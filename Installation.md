@@ -19,3 +19,16 @@ To find your profile, open `about:support` on Firefox.
 
 Look for `Profile Folder` under Application Basics and press the "Open Folder" button.
 
+## Extracting the theme
+### Preparations
+On your Firefox profile, look for a `chrome` folder and open the folder.
+
+![chrome](https://github.com/windows-experience/eXPeriencefox/assets/94665268/624c9af7-98a3-49f3-809f-b9c9c32a63be)
+
+Make sure all the contents of the folder are properly deleted.
+
+### Extracting
+To extract the theme, open the ZIP file using a program of your choice. [7-Zip](http://7-zip.org/) will do the job and is the preferred choice. Extract all the files inside the ZIP archive. Make sure that you are **NOT** extracting the entire `eXPerience-main` folder, and only the contents inside the folder.
+
+## After Installation
+After extracting the files to eXPeriencefox, restart Firefox. Changes will be applied upon restart.
