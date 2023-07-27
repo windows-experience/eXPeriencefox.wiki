@@ -44,7 +44,7 @@ On your Firefox profile, look for a `chrome` folder and open the folder.
 Make sure all the contents of the folder are properly deleted.
 
 ### Extracting
-To extract the theme, open the ZIP file using a program of your choice. [7-Zip](http://7-zip.org/) will do the job and is the preferred choice. Extract all the files inside the ZIP archive. Make sure that you are **NOT** extracting the entire `eXPerience-main` folder, and only the contents inside the folder.
+To extract the theme, open the ZIP file using a program of your choice. [7-Zip](http://7-zip.org/) will do the job and is the preferred choice. Extract all the files inside the `chrome` folder. Make sure that you are **NOT** extracting the entire `chrome` folder, and only the contents inside the folder.
 
 ## After Installation
 After extracting the files to eXPeriencefox, restart Firefox. Changes will be applied upon restart. By default, the layout will be wrong. To customize the layout of Firefox, right click on any toolbar and press the "Customize Firefox" menu item. From there, enable the "Title Bar" option on the bottom left and customize the layout.
